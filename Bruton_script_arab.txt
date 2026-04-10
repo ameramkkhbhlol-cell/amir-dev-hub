@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/bruton-dev/Scripts/refs/heads/main/Load%20hub.lua"))()
